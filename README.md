@@ -16,11 +16,7 @@
 
 ## 🛠️ Tech Stack
 
-<div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,numpy,pandas,git,github,linux,vscode&perline=7&theme=dark" alt="Tech stack" />
-
-<br/><br/>
 
 <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS"/>
 <img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white" alt="ArcGIS"/>
