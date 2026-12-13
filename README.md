@@ -1,8 +1,25 @@
-![Waad Abid, Geo-resources & Environment engineering student](banner.svg)
+<p align="center">
+  <img src="hero.svg" alt="Animated vertical electrical sounding: Waad Abid, Geo-resources and Environment engineering student" width="100%">
+</p>
 
 ### 👋 Hello
 
-I'm an engineering student at **ENIS (Tunisia)**. I read the subsurface through **seismic data, electrical surveys and maps**, and I'm learning Python to make that work faster.
+I'm an engineering student at **ENIS (Tunisia)**. I read the subsurface through **seismic data, electrical surveys and maps**, and I'm learning Python to make that work faster and clearer.
+
+### 🕳️ My profile, as a borehole log
+
+```text
+ DEPTH    FORMATION         WHAT'S THERE
+ ──────   ───────────────   ───────────────────────────────────────
+    0 m   ░ SURFACE ░░░░░   Engineering student, ENIS (Tunisia)
+  -75 m   ▒ VES ZONE ▒▒▒▒   Electrical surveys: VES and ERT
+ -180 m   ▓ DRILL TARGET    Groundwater exploration: from geophysics
+                            to drilling advice
+  ~2 km   █ RESERVOIR ███   Seismic interpretation, Gulf of Gabès
+     ?    · UNEXPLORED ·    Python toolkits: coming next
+```
+
+<sub>Every depth is a real number from my work: about 75 m investigation depth for a VES, a 180 m exploration borehole recommended, and a reservoir around 2 km deep on a seismic section.</sub>
 
 ### 🔑 Keywords *(click one to explore it)*
 
@@ -16,5 +33,7 @@ I'm an engineering student at **ENIS (Tunisia)**. I read the subsurface through 
 
 **Tools:** `Petrel` · `QGIS` · `ArcGIS` · `IDRISI` · `AutoCAD` · `RES2DINV` · `IPI2Win`
 
-[![Explore my interactive page](https://img.shields.io/badge/Explore_my_interactive_page-16303a?style=for-the-badge)](https://USERNAME.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waad-abid-7062aa456)
+<p>
+  <a href="https://USERNAME.github.io"><img src="https://img.shields.io/badge/Explore_my_interactive_page-16303a?style=for-the-badge" alt="Explore my interactive page"></a>
+  <a href="https://www.linkedin.com/in/waad-abid-7062aa456"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
