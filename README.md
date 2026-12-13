@@ -1,58 +1,83 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:1d4ed8&height=180&section=header&text=Waad%20Abid&fontSize=42&fontColor=ffffff&animation=fadeIn)
+# 👋 Hi, I'm Waad Abid
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0F766E&center=true&vCenter=true&width=600&lines=Geoscience+Engineering+Student;Geophysics+%7C+Seismic+%7C+ERT+%26+VES;GIS+%26+Mapping;Hydrogeology+%26+Environment;Learning+Python+for+Geoscience)](https://github.com/abidwaad)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=0F766E&center=true&vCenter=true&width=650&lines=Geoscience+Engineering+Student;Geophysics+%7C+Seismic+%7C+ERT+%7C+GIS+%7C+Hydrogeology" alt="Geoscience Engineering Student" />
 
 📍 Tunisia · 🎓 ENIS, Sfax
 
-<p align="center">
-  <a href="https://qgis.org"><img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS"/></a>
-  <a href="https://www.esri.com/en-us/arcgis/about-arcgis/overview"><img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white" alt="ArcGIS"/></a>
-  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/></a>
-  <a href="https://www.autodesk.com/products/autocad"><img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD"/></a>
-  <a href="https://www.microsoft.com/microsoft-365/excel"><img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/></a>
-  <img src="https://img.shields.io/badge/Petrel-00A3E0?style=for-the-badge" alt="Petrel"/>
-  <img src="https://img.shields.io/badge/Procys-0f766e?style=for-the-badge" alt="Procys"/>
-  <img src="https://img.shields.io/badge/RES2DINV-1d4ed8?style=for-the-badge" alt="RES2DINV"/>
-  <img src="https://img.shields.io/badge/IPI2-92400e?style=for-the-badge" alt="IPI2"/>
-</p>
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](ADD-YOUR-LINKEDIN-URL)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+## 👩‍💻 About Me
+
+- 🌍 Geo-resources & Environment engineering student, focused on **geophysics**, **GIS** and **hydrogeology**
+- 🛢️ Two internships: **ETAP** (seismic interpretation) and **GEOPLUS** (electrical prospecting, fieldwork)
+- 🌱 Learning **Python** to process and visualize geoscience data
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,numpy,pandas,git,github,linux,vscode&perline=7&theme=dark" alt="Tech stack" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS"/>
+<img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white" alt="ArcGIS"/>
+<img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+<br/>
+<img src="https://img.shields.io/badge/Petrel-00A3E0?style=for-the-badge" alt="Petrel"/>
+<img src="https://img.shields.io/badge/Procys-0f766e?style=for-the-badge" alt="Procys"/>
+<img src="https://img.shields.io/badge/RES2DINV-1d4ed8?style=for-the-badge" alt="RES2DINV"/>
+<img src="https://img.shields.io/badge/IPI2-92400e?style=for-the-badge" alt="IPI2"/>
+<img src="https://img.shields.io/badge/IDRISI-b45309?style=for-the-badge" alt="IDRISI"/>
 
 </div>
 
----
+## 📊 GitHub Dashboard
 
-## 🌍 About Me
+<div align="center">
 
-Geo-resources & Environment engineering student with two internships in
-**geophysics** (**ETAP** and **GEOPLUS**). I work on **seismic interpretation**,
-**electrical prospecting (VES / ERT)** and **GIS mapping**, and I'm motivated by
-natural resource exploration, hydrogeology and environmental challenges.
+<img width="70%" src="https://streak-stats.demolab.com?user=abidwaad&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-- 🔭 Now exploring: **Python for geoscience data** (NumPy · pandas · Matplotlib)
-- 🤝 Open to: internships and projects in geophysics, hydrogeology, GIS and environmental engineering
-- 🗣️ Languages: Arabic (native) · French · English · German (basics)
+</div>
 
----
-
-## 🧭 Click to explore
+## 🚀 Experience & Projects
 
 <details>
-<summary><b>🛢️ Experience</b></summary>
+<summary><b>🛢️ ETAP: Zebaag reservoir, Gulf of Gabès</b></summary>
 
-- **ETAP, Geophysics Intern**: Zebaag reservoir (Gulf of Gabès), seismic interpretation, horizon picking and fault interpretation in Petrel
-- **GEOPLUS, Geophysics Intern**: VES and ERT surveys, fieldwork, data processing with Procys, RES2DINV and IPI2
+Seismic interpretation and structural analysis of the reservoir.
+
+```mermaid
+flowchart LR
+    A[Seismic data] --> B[Horizon picking] --> C[Fault interpretation] --> D[Structural analysis]
+```
+
+**Tools:** Petrel
 
 </details>
 
 <details>
-<summary><b>🧪 Projects</b></summary>
+<summary><b>⚡ GEOPLUS: subsurface characterization</b></summary>
+
+Electrical prospecting (VES and ERT) with fieldwork and data processing.
+
+```mermaid
+flowchart LR
+    F[Field survey] --> P[Data processing] --> I[Inversion / interpretation] --> R[Subsurface model]
+```
+
+**Tools:** Procys · RES2DINV · IPI2 · Excel
+
+</details>
+
+<details>
+<summary><b>🧪 Academic projects</b></summary>
 
 - 🏭 Industrial & agricultural pollution study
-- ⚡ Green hydrogen and the energy transition
+- ⚡ Green hydrogen and the energy transition (end-of-year project)
 - 🥾 Geology & environment field trips
 
 </details>
@@ -66,25 +91,15 @@ natural resource exploration, hydrogeology and environmental challenges.
 
 </details>
 
----
+## 📫 Let's Connect
 
-## 🛠️ Skills
+<div align="center">
 
-![Seismic](https://img.shields.io/badge/Seismic_Interpretation-0f766e?style=flat-square)
-![ERT](https://img.shields.io/badge/ERT-1d4ed8?style=flat-square)
-![VES](https://img.shields.io/badge/VES-1d4ed8?style=flat-square)
-![Hydrogeology](https://img.shields.io/badge/Hydrogeology-0891b2?style=flat-square)
-![Structural Geology](https://img.shields.io/badge/Structural_Geology-92400e?style=flat-square)
-![Pollution Studies](https://img.shields.io/badge/Pollution_Studies-b45309?style=flat-square)
-![Fieldwork](https://img.shields.io/badge/Fieldwork-15803d?style=flat-square)
+<a href="ADD-YOUR-LINKEDIN-URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+</div>
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abidwaad&show_icons=true&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abidwaad&layout=compact&theme=tokyonight" height="150"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:0f766e&height=100&section=footer"/>
+<p align="center"><i>Exploring • Learning • Mapping</i></p>
