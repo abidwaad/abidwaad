@@ -2,38 +2,19 @@
 
 ### 👋 Hello
 
-I'm an engineering student at **ENIS (Tunisia)**. I read the subsurface through **seismic data, electrical surveys and maps**, and I'm learning Python to make that work faster and clearer.
+I'm an engineering student at **ENIS (Tunisia)**. I read the subsurface through **seismic data, electrical surveys and maps**, and I'm learning Python to make that work faster.
 
-**Dig deeper** ⛏️ *(click a layer)*
+### 🔑 Keywords *(click one to explore it)*
 
-<details>
-<summary>🟫 <b>Layer 1: What I work on</b></summary>
-<br>
+[![Seismic](https://img.shields.io/badge/Seismic_interpretation-16303a?style=for-the-badge)](https://USERNAME.github.io/#seismic)
+[![VES](https://img.shields.io/badge/VES-2b5560?style=for-the-badge)](https://USERNAME.github.io/#ves)
+[![ERT](https://img.shields.io/badge/ERT-2b5560?style=for-the-badge)](https://USERNAME.github.io/#ert)
+[![Hydrogeology](https://img.shields.io/badge/Hydrogeology-b9753f?style=for-the-badge)](https://USERNAME.github.io/#hydro)
+[![GIS](https://img.shields.io/badge/GIS-b9753f?style=for-the-badge)](https://USERNAME.github.io/#gis)
+[![Environment](https://img.shields.io/badge/Environment-7a4a35?style=for-the-badge)](https://USERNAME.github.io/#environment)
+[![Python](https://img.shields.io/badge/Python_(learning)-7a4a35?style=for-the-badge)](https://USERNAME.github.io/#python)
 
-- Seismic interpretation of a reservoir in the Gulf of Gabès
-- VES and ERT surveys for subsurface and groundwater studies
-- GIS mapping and environmental projects
+**Tools:** `Petrel` · `QGIS` · `ArcGIS` · `IDRISI` · `AutoCAD` · `RES2DINV` · `IPI2Win`
 
-</details>
-
-<details>
-<summary>🟧 <b>Layer 2: Tools I use</b></summary>
-<br>
-
-`Petrel` · `QGIS` · `ArcGIS` · `IDRISI` · `AutoCAD` · `RES2DINV` · `IPI2Win` · `Python (learning)`
-
-</details>
-
-<details>
-<summary>🟨 <b>Layer 3: Coming next on this profile</b></summary>
-<br>
-
-- [ ] A Python toolkit to plot and fit VES curves
-- [ ] Seismic attributes on synthetic data
-- [ ] A QGIS pollution-mapping workflow
-
-</details>
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/Connect_with_me-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waad-abid-7062aa456)
+[![Explore my interactive page](https://img.shields.io/badge/Explore_my_interactive_page-16303a?style=for-the-badge)](https://USERNAME.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waad-abid-7062aa456)
