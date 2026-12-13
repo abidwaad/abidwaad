@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Waad 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=2C7AC3&center=true&vCenter=true&width=520&lines=Engineering+student+%7C+Geo-resources+%26+Environment;Geophysics+%C2%B7+Seismic+%C2%B7+VES+%C2%B7+ERT;GIS+%26+mapping;Learning+Python+for+geoscience" alt="Typing animation">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=2C7AC3&center=true&vCenter=true&width=520&lines= Engineering+student+%7C+Geo-resources+%26+Environment;Geophysics+%C2%B7+Seismic+%C2%B7+VES+%C2%B7+ERT;GIS+%26+mapping;Learning+Python+for+geoscience" alt="Typing animation">
 </p>
 
 Engineering student at **ENIS (Tunisia)**. I turn data from the ground into models people can use, through seismic interpretation, electrical prospecting and GIS. 🌍
