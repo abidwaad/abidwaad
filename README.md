@@ -1,44 +1,39 @@
-<h1 align="center">Hi, I'm Waad 👋</h1>
+![Waad Abid, Geo-resources & Environment engineering student](banner.svg)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=2C7AC3&center=true&vCenter=true&width=520&lines= Engineering+student+%7C+Geo-resources+%26+Environment;Geophysics+%C2%B7+Seismic+%C2%B7+VES+%C2%B7+ERT;GIS+%26+mapping;Learning+Python+for+geoscience" alt="Typing animation">
-</p>
+### 👋 Hello
 
-Engineering student at **ENIS (Tunisia)**. I turn data from the ground into models people can use, through seismic interpretation, electrical prospecting and GIS. 🌍
+I'm an engineering student at **ENIS (Tunisia)**. I read the subsurface through **seismic data, electrical surveys and maps**, and I'm learning Python to make that work faster and clearer.
+
+**Dig deeper** ⛏️ *(click a layer)*
 
 <details>
-<summary><b>🔍 What I do</b> (click)</summary>
+<summary>🟫 <b>Layer 1: What I work on</b></summary>
 <br>
 
-- Seismic interpretation on a Gulf of Gabès reservoir
+- Seismic interpretation of a reservoir in the Gulf of Gabès
 - VES and ERT surveys for subsurface and groundwater studies
-- GIS and mapping
+- GIS mapping and environmental projects
 
 </details>
 
 <details>
-<summary><b>🧰 Tools</b> (click)</summary>
+<summary>🟧 <b>Layer 2: Tools I use</b></summary>
 <br>
 
-![Python](https://img.shields.io/badge/Python-basics-3776AB?logo=python&logoColor=white)
-![QGIS](https://img.shields.io/badge/QGIS-589632?logo=qgis&logoColor=white)
-![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?logo=arcgis&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?logo=autodesk&logoColor=white)
-
-Petrel · IDRISI · RES2DINV · IPI2Win
+`Petrel` · `QGIS` · `ArcGIS` · `IDRISI` · `AutoCAD` · `RES2DINV` · `IPI2Win` · `Python (learning)`
 
 </details>
 
 <details>
-<summary><b>🚧 Coming soon</b> (click)</summary>
+<summary>🟨 <b>Layer 3: Coming next on this profile</b></summary>
 <br>
 
-- [ ] VES curve toolkit in Python
+- [ ] A Python toolkit to plot and fit VES curves
 - [ ] Seismic attributes on synthetic data
-- [ ] QGIS pollution mapping
+- [ ] A QGIS pollution-mapping workflow
 
 </details>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/waad-abid-7062aa456"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/Connect_with_me-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waad-abid-7062aa456)
