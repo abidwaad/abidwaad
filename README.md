@@ -13,21 +13,24 @@
 - 🌍 Geo-resources & Environment engineering student, focused on **geophysics**, **GIS** and **hydrogeology**
 - 🛢️ Two internships: **ETAP** (seismic interpretation) and **GEOPLUS** (electrical prospecting, fieldwork)
 - 🌱 Learning **Python** to process and visualize geoscience data
+- 🤝 Open to internships and projects in geophysics, hydrogeology, GIS and environmental engineering
+- 🗣️ Arabic (native) · French · English · German (basics)
 
 ## 🛠️ Tech Stack
 
-
+<div align="center">
 
 <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS"/>
 <img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white" alt="ArcGIS"/>
+<img src="https://img.shields.io/badge/IDRISI-b45309?style=for-the-badge" alt="IDRISI"/>
 <img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD"/>
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <br/>
 <img src="https://img.shields.io/badge/Petrel-00A3E0?style=for-the-badge" alt="Petrel"/>
 <img src="https://img.shields.io/badge/Procys-0f766e?style=for-the-badge" alt="Procys"/>
 <img src="https://img.shields.io/badge/RES2DINV-1d4ed8?style=for-the-badge" alt="RES2DINV"/>
 <img src="https://img.shields.io/badge/IPI2-92400e?style=for-the-badge" alt="IPI2"/>
-<img src="https://img.shields.io/badge/IDRISI-b45309?style=for-the-badge" alt="IDRISI"/>
 
 </div>
 
@@ -44,6 +47,8 @@
 <details>
 <summary><b>🛢️ ETAP: Zebaag reservoir, Gulf of Gabès</b></summary>
 
+<br/>
+
 Seismic interpretation and structural analysis of the reservoir.
 
 ```mermaid
@@ -57,6 +62,8 @@ flowchart LR
 
 <details>
 <summary><b>⚡ GEOPLUS: subsurface characterization</b></summary>
+
+<br/>
 
 Electrical prospecting (VES and ERT) with fieldwork and data processing.
 
@@ -72,6 +79,8 @@ flowchart LR
 <details>
 <summary><b>🧪 Academic projects</b></summary>
 
+<br/>
+
 - 🏭 Industrial & agricultural pollution study
 - ⚡ Green hydrogen and the energy transition (end-of-year project)
 - 🥾 Geology & environment field trips
@@ -80,6 +89,8 @@ flowchart LR
 
 <details>
 <summary><b>🎓 Education</b></summary>
+
+<br/>
 
 - 2025 – 2026: Engineering cycle, Geo-resources & Environment, **ENIS**
 - 2023 – 2025: Preparatory cycle Biology-Geology, **IPEIS**
@@ -92,10 +103,4 @@ flowchart LR
 <div align="center">
 
 <a href="ADD-YOUR-LINKEDIN-URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-</div>
-
----
-
-<p align="center"><i>Exploring • Learning • Mapping</i></p>
+<a href="mailto:YOUR-EMAIL">
