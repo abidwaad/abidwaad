@@ -1,39 +1,52 @@
+<h1 align="center">Hi, I'm Waad Abid 👋</h1>
+
 <p align="center">
-  <img src="hero.svg" alt="Animated vertical electrical sounding: Waad Abid, Geo-resources and Environment engineering student" width="100%">
+  [Your title, e.g. Computer Science student / Software Developer] · [City, Country] 🇹🇳
+  <br/>
+  Building [what you build] and learning [what you're learning].
 </p>
 
-### 👋 Hello
+---
 
-I'm an engineering student at **ENIS (Tunisia)**. I read the subsurface through **seismic data, electrical surveys and maps**, and I'm learning Python to make that work faster and clearer.
+## 🧑‍💻 About Me
 
-### 🕳️ My profile, as a borehole log
+I'm a [role/background] passionate about [2–3 areas, e.g. web development, AI, cybersecurity].
+I enjoy turning ideas into clean, useful projects and I'm always looking to learn something new.
 
-```text
- DEPTH    FORMATION         WHAT'S THERE
- ──────   ───────────────   ───────────────────────────────────────
-    0 m   ░ SURFACE ░░░░░   Engineering student, ENIS (Tunisia)
-  -75 m   ▒ VES ZONE ▒▒▒▒   Electrical surveys: VES and ERT
- -180 m   ▓ DRILL TARGET    Groundwater exploration: from geophysics
-                            to drilling advice
-  ~2 km   █ RESERVOIR ███   Seismic interpretation, Gulf of Gabès
-     ?    · UNEXPLORED ·    Python toolkits: coming next
-```
+- 🔭 Currently working on: **[project name]** – [one-line description]
+- 🌱 Currently learning: **[technology/skill]**
+- 🤝 Looking to collaborate on: **[type of projects]**
+- 💬 Ask me about: **[topics]**
+- 🌍 Languages: Arabic, French, English
 
-<sub>Every depth is a real number from my work: about 75 m investigation depth for a VES, a 180 m exploration borehole recommended, and a reservoir around 2 km deep on a seismic section.</sub>
+## 🛠️ Tech Stack
 
-### 🔑 Keywords *(click one to explore it)*
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-[![Seismic](https://img.shields.io/badge/Seismic_interpretation-16303a?style=for-the-badge)](https://USERNAME.github.io/#seismic)
-[![VES](https://img.shields.io/badge/VES-2b5560?style=for-the-badge)](https://USERNAME.github.io/#ves)
-[![ERT](https://img.shields.io/badge/ERT-2b5560?style=for-the-badge)](https://USERNAME.github.io/#ert)
-[![Hydrogeology](https://img.shields.io/badge/Hydrogeology-b9753f?style=for-the-badge)](https://USERNAME.github.io/#hydro)
-[![GIS](https://img.shields.io/badge/GIS-b9753f?style=for-the-badge)](https://USERNAME.github.io/#gis)
-[![Environment](https://img.shields.io/badge/Environment-7a4a35?style=for-the-badge)](https://USERNAME.github.io/#environment)
-[![Python](https://img.shields.io/badge/Python_(learning)-7a4a35?style=for-the-badge)](https://USERNAME.github.io/#python)
+*(Keep only the technologies you actually use.)*
 
-**Tools:** `Petrel` · `QGIS` · `ArcGIS` · `IDRISI` · `AutoCAD` · `RES2DINV` · `IPI2Win`
+## 🚀 Featured Projects
 
-<p>
-  <a href="https://USERNAME.github.io"><img src="https://img.shields.io/badge/Explore_my_interactive_page-16303a?style=for-the-badge" alt="Explore my interactive page"></a>
-  <a href="https://www.linkedin.com/in/waad-abid-7062aa456"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+| Project | Description | Tech |
+|---|---|---|
+| [**Project 1**](link) | What it does and why it matters | Python, Flask |
+| [**Project 2**](link) | What it does and why it matters | React, Node.js |
+| [**Project 3**](link) | What it does and why it matters | JavaScript |
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=abidwaad&show_icons=true&theme=tokyonight" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abidwaad&layout=compact&theme=tokyonight" height="150"/>
 </p>
+
+## 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](your-linkedin-url)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](your-portfolio-url)
