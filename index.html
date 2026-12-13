@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waad Abid | Geo-resources &amp; Environment</title>
+<style>
+:root{--bg:#f3f1ec;--card:#fff;--ink:#16303a;--mute:#51666b;--line:#d6d2c6;--acc:#b9753f;--chip:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1d22;--card:#17282e;--ink:#eaf0ef;--mute:#9fb3b6;--line:#2a4047;--acc:#e0a56a;--chip:#17282e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,Arial,sans-serif}
+header{background:linear-gradient(#16303a,#2b5560);color:#fff;padding:48px 20px 0}
+.in{max-width:820px;margin:0 auto}
+h1{font:700 clamp(2rem,6vw,3.2rem)/1.1 Georgia,serif;margin:0}
+header p{margin:8px 0 0;color:#f2e6c4;font-size:1.15rem}
+.strata{height:46px;margin-top:28px;background:linear-gradient(#d9c08a 0 33%,#b9753f 33% 66%,#7a4a35 66%)}
+main{padding:28px 20px 60px}
+p.hint{color:var(--mute);margin:0 0 14px}
+.group{margin:18px 0 6px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;cursor:pointer;background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+.chip:hover{border-color:var(--acc)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#panel{margin-top:26px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:8px;padding:18px 20px;min-height:120px}
+#panel h2{margin:0 0 6px;font:700 1.35rem Georgia,serif}
+#panel .used{color:var(--mute);margin-top:10px}
+a{color:var(--acc)}
+footer{margin-top:30px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <h1>Waad Abid</h1>
+  <p>Engineering student, Geo-resources &amp; Environment, ENIS (Tunisia)</p>
+  <div class="strata" aria-hidden="true"></div>
+</div></header>
+<main><div class="in">
+  <p class="hint">Tap a keyword to see what it means and where I used it.</p>
+  <div class="group">Geophysics</div>
+  <div class="chips" id="g1"></div>
+  <div class="group">Earth &amp; environment</div>
+  <div class="chips" id="g2"></div>
+  <div class="group">Tools</div>
+  <div class="chips" id="g3"></div>
+  <section id="panel" aria-live="polite"><h2>Pick a keyword</h2><div>Each keyword opens a short explanation and the work it comes from.</div></section>
+  <footer><a href="https://www.linkedin.com/in/waad-abid-7062aa456">LinkedIn</a></footer>
+</div></main>
+<script>
+(function(){
+var K=[
+["seismic","Seismic interpretation","g1","Reading a seismic section to follow horizons and faults and map a reservoir.","Zebbag reservoir study, Gulf of Gabès, with Petrel."],
+["attributes","Seismic attributes","g1","Gain, cosine phase and instantaneous phase make reflectors and faults easier to follow.","Applied to the Zebbag and Orbata horizons."],
+["ves","VES","g1","Vertical Electrical Sounding: resistivity measured with growing electrode spacing to see layers with depth.","Schlumberger array, AB about 600 m, investigation depth about 75 m, Ouzra (Mornag)."],
+["ert","ERT","g1","Electrical Resistivity Tomography: a 2D image of resistivity along a profile.","Schlumberger and pole-dipole profile at Aïn Gharsallah (Siliana)."],
+["inversion","Inversion","g1","Finding the subsurface model that best reproduces the measured data.","IPI2Win for 1D VES, RES2DINV for 2D ERT."],
+["hydro","Hydrogeology","g2","The study of groundwater and the formations that store it.","VES and ERT surveys used to assess groundwater potential."],
+["structural","Structural geology","g2","Faults, folds and salt tectonics that shape traps and reservoirs.","Normal faults, horsts, grabens and Triassic diapirs on the Zebbag section."],
+["environment","Environment","g2","Pollution, resources and the energy transition.","Academic project on industrial and agricultural pollution, and a project on green hydrogen."],
+["field","Fieldwork","g2","Surveys in the field: placing points, laying out electrodes, collecting and checking data.","GEOPLUS internship, with GPS positioning and SYSCAL acquisition."],
+["gis","GIS","g3","Mapping and spatial analysis of geological and environmental data.","ArcGIS, QGIS and IDRISI."],
+["petrel","Petrel","g3","Seismic interpretation software.","Horizon picking and fault interpretation at ETAP."],
+["python","Python","g3","Programming for data processing. I am building my skills.","Basics today, with VES and seismic mini-projects planned."],
+["excel","Excel","g3","Data organisation and quick plots.","Bilogarithmic VES curve from field measurements."]];
+var by={},chips=[];
+K.forEach(function(k){
+  by[k[0]]=k;
+  var b=document.createElement("button");b.className="chip";b.type="button";b.textContent=k[1];b.setAttribute("aria-pressed","false");b.dataset.id=k[0];
+  b.addEventListener("click",function(){show(k[0],true)});
+  document.getElementById(k[2]).appendChild(b);chips.push(b);
+});
+function show(id,setHash){
+  var k=by[id];if(!k)return;
+  chips.forEach(function(c){c.setAttribute("aria-pressed",c.dataset.id===id?"true":"false")});
+  var p=document.getElementById("panel");p.textContent="";
+  var h=document.createElement("h2");h.textContent=k[1];
+  var d=document.createElement("div");d.textContent=k[3];
+  var u=document.createElement("div");u.className="used";u.textContent="Where: "+k[4];
+  p.appendChild(h);p.appendChild(d);p.appendChild(u);
+  if(setHash){try{history.replaceState(null,"","#"+id)}catch(e){}}
+}
+function fromHash(){var id=location.hash.replace("#","");if(by[id])show(id,false)}
+window.addEventListener("hashchange",fromHash);fromHash();
+})();
+</script>
+</body>
+</html>
