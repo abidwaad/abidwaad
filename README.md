@@ -1,69 +1,44 @@
-# Hi, I'm Waad Abid 👋
+<h1 align="center">Hi, I'm Waad 👋</h1>
 
-**Engineering student in Geo-resources & Environment** at ENIS (National School of Engineers of Sfax), Tunisia.
-I work at the meeting point of **geophysics, GIS and data**: turning measurements from the ground into models people can use.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=2C7AC3&center=true&vCenter=true&width=520&lines=Engineering+student+%7C+Geo-resources+%26+Environment;Geophysics+%C2%B7+Seismic+%C2%B7+VES+%C2%B7+ERT;GIS+%26+mapping;Learning+Python+for+geoscience" alt="Typing animation">
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-waad--abid-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waad-abid-7062aa456)
+Engineering student at **ENIS (Tunisia)**. I turn data from the ground into models people can use, through seismic interpretation, electrical prospecting and GIS. 🌍
 
----
+<details>
+<summary><b>🔍 What I do</b> (click)</summary>
+<br>
 
-## 🌍 What I do
+- Seismic interpretation on a Gulf of Gabès reservoir
+- VES and ERT surveys for subsurface and groundwater studies
+- GIS and mapping
 
-- **Seismic interpretation**: horizon picking, fault interpretation and seismic attributes on a Gulf of Gabès reservoir (Petrel).
-- **Electrical prospecting**: field acquisition, processing and inversion of VES (SEV) and ERT data for subsurface characterization and groundwater exploration.
-- **GIS & mapping**: ArcGIS, QGIS, IDRISI.
-- **Environment**: industrial and agricultural pollution, and the green hydrogen energy transition.
+</details>
 
-## 🔬 Field experience
-
-| Where | What I worked on |
-|---|---|
-| **ETAP** (internship) | Geophysical study and seismic interpretation of the Zebbag reservoir, Gulf of Gabès |
-| **GEOPLUS** (internship) | VES and ERT acquisition, processing and interpretation; input to a drilling recommendation |
-
-## 🧰 Toolbox
+<details>
+<summary><b>🧰 Tools</b> (click)</summary>
+<br>
 
 ![Python](https://img.shields.io/badge/Python-basics-3776AB?logo=python&logoColor=white)
 ![QGIS](https://img.shields.io/badge/QGIS-589632?logo=qgis&logoColor=white)
 ![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?logo=arcgis&logoColor=white)
 ![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?logo=autodesk&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
 
-Also: Petrel · IDRISI · Procys · RES2DINV · IPI2Win
+Petrel · IDRISI · RES2DINV · IPI2Win
 
-## 📐 The physics I use every week
+</details>
 
-For a Schlumberger VES, apparent resistivity is computed from the injected current and the measured potential:
+<details>
+<summary><b>🚧 Coming soon</b> (click)</summary>
+<br>
 
-$$\rho_a = K \,\frac{\Delta V}{I}, \qquad K = \pi\,\frac{(AB/2)^2-(MN/2)^2}{MN}$$
+- [ ] VES curve toolkit in Python
+- [ ] Seismic attributes on synthetic data
+- [ ] QGIS pollution mapping
 
-```python
-import numpy as np
+</details>
 
-def schlumberger_rho_a(ab_half, mn, delta_v, current):
-    """Apparent resistivity (ohm.m) for a Schlumberger array.
-    ab_half: AB/2 (m), mn: MN (m), delta_v: volts, current: amperes"""
-    k = np.pi * (ab_half**2 - (mn / 2)**2) / mn
-    return k * delta_v / current
-```
-
-## 🚧 Building in public: what's coming
-
-I'm just starting my GitHub, so my repositories will appear here step by step. All of them will use **open or synthetic data**, never confidential client data.
-
-- [ ] `ves-toolkit`: plot bilogarithmic VES curves and fit simple layered models in Python
-- [ ] `seismic-attributes`: instantaneous phase and cosine phase on synthetic traces (Hilbert transform)
-- [ ] `gis-pollution-mapping`: a QGIS workflow on open environmental data
-- [ ] `geoscience-notes`: short, clear notes on geophysical methods (VES, ERT, seismic)
-
-## 🎯 Currently
-
-- Finishing my engineering cycle in Geo-resources & Environment
-- Learning Python for geoscience data processing
-- Looking for opportunities in **geophysics, hydrogeology, natural resource exploration and environment**
-
-## 📫 Let's connect
-
-LinkedIn: [waad-abid](https://www.linkedin.com/in/waad-abid-7062aa456)
-
-*"The ground tells a story. Geophysics is how I learn to read it."*
+<p align="center">
+  <a href="https://www.linkedin.com/in/waad-abid-7062aa456"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
