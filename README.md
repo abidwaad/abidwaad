@@ -6,6 +6,18 @@
 
 📍 Tunisia · 🎓 ENIS, Sfax
 
+<p align="center">
+  <a href="https://qgis.org"><img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS"/></a>
+  <a href="https://www.esri.com/en-us/arcgis/about-arcgis/overview"><img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white" alt="ArcGIS"/></a>
+  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/></a>
+  <a href="https://www.autodesk.com/products/autocad"><img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD"/></a>
+  <a href="https://www.microsoft.com/microsoft-365/excel"><img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/></a>
+  <img src="https://img.shields.io/badge/Petrel-00A3E0?style=for-the-badge" alt="Petrel"/>
+  <img src="https://img.shields.io/badge/Procys-0f766e?style=for-the-badge" alt="Procys"/>
+  <img src="https://img.shields.io/badge/RES2DINV-1d4ed8?style=for-the-badge" alt="RES2DINV"/>
+  <img src="https://img.shields.io/badge/IPI2-92400e?style=for-the-badge" alt="IPI2"/>
+</p>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](ADD-YOUR-LINKEDIN-URL)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
 
@@ -20,7 +32,9 @@ Geo-resources & Environment engineering student with two internships in
 **electrical prospecting (VES / ERT)** and **GIS mapping**, and I'm motivated by
 natural resource exploration, hydrogeology and environmental challenges.
 
-> 🔭 Now exploring: **Python for geoscience data** (NumPy · pandas · Matplotlib)
+- 🔭 Now exploring: **Python for geoscience data** (NumPy · pandas · Matplotlib)
+- 🤝 Open to: internships and projects in geophysics, hydrogeology, GIS and environmental engineering
+- 🗣️ Languages: Arabic (native) · French · English · German (basics)
 
 ---
 
@@ -52,29 +66,16 @@ natural resource exploration, hydrogeology and environmental challenges.
 
 </details>
 
-<details>
-<summary><b>🗣️ Languages</b></summary>
-
-Arabic (native) · French · English · German (basics)
-
-</details>
-
 ---
 
-## 🛠️ Skills (click a badge)
-
-[![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white)](https://www.esri.com/en-us/arcgis/about-arcgis/overview)
-[![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)](https://qgis.org)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
-[![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white)](https://www.autodesk.com/products/autocad)
-[![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
-[![Petrel](https://img.shields.io/badge/Petrel-00A3E0?style=for-the-badge&logo=slb&logoColor=white)](https://www.slb.com/products-and-services/delivering-digital-at-scale/software/petrel-subsurface-software)
+## 🛠️ Skills
 
 ![Seismic](https://img.shields.io/badge/Seismic_Interpretation-0f766e?style=flat-square)
 ![ERT](https://img.shields.io/badge/ERT-1d4ed8?style=flat-square)
 ![VES](https://img.shields.io/badge/VES-1d4ed8?style=flat-square)
 ![Hydrogeology](https://img.shields.io/badge/Hydrogeology-0891b2?style=flat-square)
 ![Structural Geology](https://img.shields.io/badge/Structural_Geology-92400e?style=flat-square)
+![Pollution Studies](https://img.shields.io/badge/Pollution_Studies-b45309?style=flat-square)
 ![Fieldwork](https://img.shields.io/badge/Fieldwork-15803d?style=flat-square)
 
 ---
